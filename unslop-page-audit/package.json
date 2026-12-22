@@ -1,0 +1,11 @@
+{
+  "name": "unslop-page-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Screenshot and style-metrics helper for the unslop-page-audit skill",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
